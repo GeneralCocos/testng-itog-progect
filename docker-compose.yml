@@ -1,0 +1,159 @@
+version: "3.9"
+
+services:
+  # ------------------- POSTGRES: AIRFLOW META -------------------
+  airflow-db:
+    image: postgres:16
+    container_name: airflow-db
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U airflow"]
+      interval: 5s
+      retries: 5
+    volumes:
+      - airflow_db_data:/var/lib/postgresql/data
+    networks: [kafka_net]
+
+  # ------------------- POSTGRES: SOURCE (OLTP) -------------------
+  pg-source:
+    image: postgres:16
+    container_name: pg-source
+    environment:
+      POSTGRES_USER: bank
+      POSTGRES_PASSWORD: bank
+      POSTGRES_DB: bank_src
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bank"]
+      interval: 5s
+      retries: 5
+    volumes:
+      - pg_source_data:/var/lib/postgresql/data
+      - ./sql/source:/docker-entrypoint-initdb.d
+    ports:
+      - "5432:5432"
+    networks: [kafka_net]
+
+  # ------------------- POSTGRES: TARGET (DWH) -------------------
+  pg-target:
+    image: postgres:16
+    container_name: pg-target
+    environment:
+      POSTGRES_USER: bank
+      POSTGRES_PASSWORD: bank
+      POSTGRES_DB: bank_dwh
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bank"]
+      interval: 5s
+      retries: 5
+    volumes:
+      - pg_target_data:/var/lib/postgresql/data
+      - ./sql/target:/docker-entrypoint-initdb.d
+    ports:
+      - "5434:5432"        # localhost:5434 -> bank_dwh
+    networks: [kafka_net]
+
+  # ------------------- AIRFLOW INIT (build image) -------------------
+  airflow-init:
+    build:
+      context: ./airflow          # тут твой Dockerfile с Java + pyspark
+    image: airflow-spark:2.9.0    # имя единого образа для всех Airflow-сервисов
+    container_name: airflow-init
+    user: "${AIRFLOW_UID:-50000}:0"
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__FERNET_KEY: "pZp9n6uN4eW1U1zszbmWzxubUoilKx2oyS9MhUlCT3c="
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "true"
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@airflow-db:5432/airflow
+      AIRFLOW__WEBSERVER__SECRET_KEY: "CHANGE_ME_SUPER_SECRET_1234567890"
+      AIRFLOW__CORE__DEFAULT_TIMEZONE: "Europe/Moscow"
+      TZ: "Europe/Moscow"
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/logs:/opt/airflow/logs
+      - ./airflow/plugins:/opt/airflow/plugins
+    depends_on:
+      airflow-db:
+        condition: service_healthy
+      pg-source:
+        condition: service_healthy
+      pg-target:
+        condition: service_healthy
+    entrypoint: /bin/bash
+    command:
+      - -c
+      - |
+        echo "Initializing Airflow DB..."
+        airflow db init
+        airflow users create \
+          --username admin \
+          --firstname Admin \
+          --lastname User \
+          --role Admin \
+          --email admin@example.com \
+          --password admin
+        echo "Airflow init done."
+    restart: "no"
+    networks: [kafka_net]
+
+  # ------------------- AIRFLOW WEBSERVER -------------------
+  airflow-webserver:
+    image: airflow-spark:2.9.0    # тот же образ, что собрали в airflow-init
+    container_name: airflow-webserver
+    user: "${AIRFLOW_UID:-50000}:0"
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__FERNET_KEY: "pZp9n6uN4eW1U1zszbmWzxubUoilKx2oyS9MhUlCT3c="
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@airflow-db:5432/airflow
+      AIRFLOW__WEBSERVER__SECRET_KEY: "CHANGE_ME_SUPER_SECRET_1234567890"
+      AIRFLOW__CORE__DEFAULT_TIMEZONE: "Europe/Moscow"
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      TZ: "Europe/Moscow"
+    command: webserver
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/logs:/opt/airflow/logs
+      - ./airflow/plugins:/opt/airflow/plugins
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+    restart: always
+    networks: [kafka_net]
+
+  # ------------------- AIRFLOW SCHEDULER -------------------
+  airflow-scheduler:
+    image: airflow-spark:2.9.0
+    container_name: airflow-scheduler
+    user: "${AIRFLOW_UID:-50000}:0"
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__FERNET_KEY: "pZp9n6uN4eW1U1zszbmWzxubUoilKx2oyS9MhUlCT3c="
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@airflow-db:5432/airflow
+      AIRFLOW__WEBSERVER__SECRET_KEY: "CHANGE_ME_SUPER_SECRET_1234567890"
+      AIRFLOW__CORE__DEFAULT_TIMEZONE: "Europe/Moscow"
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      TZ: "Europe/Moscow"
+    command: scheduler
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/logs:/opt/airflow/logs
+      - ./airflow/plugins:/opt/airflow/plugins
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+    restart: always
+    networks: [kafka_net]
+
+# ------------------- NETWORKS & VOLUMES -------------------
+networks:
+  kafka_net:
+
+volumes:
+  airflow_db_data:
+  pg_source_data:
+  pg_target_data:

@@ -1,0 +1,55 @@
+[2025-12-10T00:43:20.059+0300] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-12-10T00:43:20.554+0300] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: pg_to_pg_spark.spark_pg_to_pg scheduled__2025-12-08T21:00:00+00:00 [queued]>
+[2025-12-10T00:43:20.572+0300] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: pg_to_pg_spark.spark_pg_to_pg scheduled__2025-12-08T21:00:00+00:00 [queued]>
+[2025-12-10T00:43:20.573+0300] {taskinstance.py:2303} INFO - Starting attempt 1 of 1
+[2025-12-10T00:43:20.618+0300] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): spark_pg_to_pg> on 2025-12-08 21:00:00+00:00
+[2025-12-10T00:43:20.629+0300] {standard_task_runner.py:63} INFO - Started process 1432 to run task
+[2025-12-10T00:43:20.637+0300] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'pg_to_pg_spark', 'spark_pg_to_pg', 'scheduled__2025-12-08T21:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/pg_to_pg_spark.py', '--cfg-path', '/tmp/tmp9tde4dfn']
+[2025-12-10T00:43:20.641+0300] {standard_task_runner.py:91} INFO - Job 6: Subtask spark_pg_to_pg
+[2025-12-10T00:43:20.829+0300] {task_command.py:426} INFO - Running <TaskInstance: pg_to_pg_spark.spark_pg_to_pg scheduled__2025-12-08T21:00:00+00:00 [running]> on host 11cc018bfcf9
+[2025-12-10T00:43:21.071+0300] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='pg_to_pg_spark' AIRFLOW_CTX_TASK_ID='spark_pg_to_pg' AIRFLOW_CTX_EXECUTION_DATE='2025-12-08T21:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-12-08T21:00:00+00:00'
+[2025-12-10T00:43:21.073+0300] {taskinstance.py:430} INFO - ::endgroup::
+[2025-12-10T08:34:39.217+0300] {local_task_job_runner.py:214} ERROR - Heartbeat time limit exceeded!
+[2025-12-10T08:34:39.534+0300] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2025-12-10T08:34:39.678+0300] {process_utils.py:132} INFO - Sending 15 to group 1432. PIDs of all processes in the group: [1433, 1432]
+[2025-12-10T08:34:39.703+0300] {process_utils.py:87} INFO - Sending the signal 15 to group 1432
+[2025-12-10T08:34:39.744+0300] {taskinstance.py:2607} ERROR - Received SIGTERM. Terminating subprocesses.
+[2025-12-10T08:34:40.783+0300] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-12-10T08:34:41.185+0300] {taskinstance.py:2890} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/pg_to_pg_spark.py", line 28, in spark_pg_to_pg
+    .getOrCreate()
+     ^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/pyspark/sql/session.py", line 497, in getOrCreate
+    sc = SparkContext.getOrCreate(sparkConf)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/pyspark/context.py", line 515, in getOrCreate
+    SparkContext(conf=conf or SparkConf())
+  File "/home/airflow/.local/lib/python3.11/site-packages/pyspark/context.py", line 201, in __init__
+    SparkContext._ensure_initialized(self, gateway=gateway, conf=conf)
+  File "/home/airflow/.local/lib/python3.11/site-packages/pyspark/context.py", line 436, in _ensure_initialized
+    SparkContext._gateway = gateway or launch_gateway(conf)
+                                       ^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/pyspark/java_gateway.py", line 104, in launch_gateway
+    time.sleep(0.1)
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 2609, in signal_handler
+    raise AirflowTaskTerminated("Task received SIGTERM signal")
+airflow.exceptions.AirflowTaskTerminated: Task received SIGTERM signal
+[2025-12-10T08:34:41.389+0300] {taskinstance.py:1205} INFO - Marking task as FAILED. dag_id=pg_to_pg_spark, task_id=spark_pg_to_pg, execution_date=20251208T210000, start_date=20251209T214320, end_date=20251210T053441
+[2025-12-10T08:34:42.084+0300] {process_utils.py:80} INFO - Process psutil.Process(pid=1432, status='terminated', exitcode=2, started='00:43:20') (1432) terminated with exit code 2
+[2025-12-10T08:34:42.087+0300] {process_utils.py:80} INFO - Process psutil.Process(pid=1433, status='terminated', started='00:43:21') (1433) terminated with exit code None
