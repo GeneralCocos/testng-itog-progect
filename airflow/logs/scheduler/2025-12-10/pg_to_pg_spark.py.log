@@ -1,0 +1,777 @@
+[2025-12-10T08:34:44.857+0300] {processor.py:161} INFO - Started process (PID=1495) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:34:44.873+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:34:44.910+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:34:44.890+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:34:45.570+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:34:45.773+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:34:45.772+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:34:45.913+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:34:45.912+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:34:46.131+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 1.311 seconds
+[2025-12-10T08:35:16.438+0300] {processor.py:161} INFO - Started process (PID=1500) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:35:16.461+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:35:16.466+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:35:16.465+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:35:16.567+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:35:16.712+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:35:16.712+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:35:16.860+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:35:16.860+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:35:16.938+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.538 seconds
+[2025-12-10T08:35:50.541+0300] {processor.py:161} INFO - Started process (PID=1505) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:35:50.585+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:35:50.637+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:35:50.636+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:35:50.942+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:35:51.107+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:35:51.106+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:35:51.315+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:35:51.315+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:35:51.523+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 1.014 seconds
+[2025-12-10T08:36:21.853+0300] {processor.py:161} INFO - Started process (PID=1510) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:36:21.855+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:36:21.857+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:36:21.857+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:36:21.890+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:36:21.938+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:36:21.938+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:36:21.986+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:36:21.986+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:36:22.016+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.175 seconds
+[2025-12-10T08:36:53.079+0300] {processor.py:161} INFO - Started process (PID=1515) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:36:53.084+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:36:53.092+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:36:53.091+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:36:53.166+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:36:53.273+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:36:53.271+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:36:53.336+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:36:53.336+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:36:53.381+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.324 seconds
+[2025-12-10T08:37:23.593+0300] {processor.py:161} INFO - Started process (PID=1520) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:37:23.595+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:37:23.598+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:37:23.598+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:37:23.630+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:37:23.675+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:37:23.675+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:37:23.726+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:37:23.726+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:37:23.767+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.183 seconds
+[2025-12-10T08:37:53.862+0300] {processor.py:161} INFO - Started process (PID=1525) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:37:53.863+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:37:53.866+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:37:53.865+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:37:53.890+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:37:53.926+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:37:53.926+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:37:53.953+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:37:53.953+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:37:53.977+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.123 seconds
+[2025-12-10T08:38:24.896+0300] {processor.py:161} INFO - Started process (PID=1530) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:38:24.899+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:38:24.902+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:38:24.902+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:38:24.936+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:38:25.012+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:38:25.012+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:38:25.077+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:38:25.076+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:38:25.138+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.251 seconds
+[2025-12-10T08:38:55.312+0300] {processor.py:161} INFO - Started process (PID=1535) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:38:55.314+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:38:55.317+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:38:55.316+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:38:55.344+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:38:55.401+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:38:55.401+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:38:55.435+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:38:55.435+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:38:55.468+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.168 seconds
+[2025-12-10T08:39:25.519+0300] {processor.py:161} INFO - Started process (PID=1540) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:39:25.520+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:39:25.522+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:39:25.522+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:39:25.546+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:39:25.583+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:39:25.583+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:39:25.614+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:39:25.613+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:39:25.645+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.134 seconds
+[2025-12-10T08:39:56.677+0300] {processor.py:161} INFO - Started process (PID=1545) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:39:56.679+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:39:56.683+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:39:56.683+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:39:56.714+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:39:56.769+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:39:56.769+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:39:56.809+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:39:56.809+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:39:56.838+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.170 seconds
+[2025-12-10T08:40:27.059+0300] {processor.py:161} INFO - Started process (PID=1550) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:40:27.074+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:40:27.088+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:40:27.082+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:40:27.177+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:40:27.348+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:40:27.348+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:40:27.465+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:40:27.465+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:40:27.536+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.522 seconds
+[2025-12-10T08:40:57.681+0300] {processor.py:161} INFO - Started process (PID=1555) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:40:57.685+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:40:57.699+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:40:57.699+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:40:57.785+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:40:57.991+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:40:57.982+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:40:58.153+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:40:58.144+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:40:58.244+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.600 seconds
+[2025-12-10T08:41:28.426+0300] {processor.py:161} INFO - Started process (PID=1560) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:41:28.428+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:41:28.441+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:41:28.440+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:41:28.523+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:41:28.700+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:41:28.700+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:41:28.835+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:41:28.834+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:41:28.935+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.536 seconds
+[2025-12-10T08:42:01.074+0300] {processor.py:161} INFO - Started process (PID=1565) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:42:01.075+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:42:01.077+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:42:01.077+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:42:01.102+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:42:01.144+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:42:01.144+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:42:01.171+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:42:01.170+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:42:01.196+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.134 seconds
+[2025-12-10T08:42:34.182+0300] {processor.py:161} INFO - Started process (PID=1570) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:42:34.183+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:42:34.185+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:42:34.185+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:42:34.211+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:42:34.243+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:42:34.243+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:42:34.268+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:42:34.268+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:42:34.292+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.118 seconds
+[2025-12-10T08:43:06.414+0300] {processor.py:161} INFO - Started process (PID=1575) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:43:06.415+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:43:06.417+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:43:06.417+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:43:06.446+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:43:06.478+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:43:06.478+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:43:06.503+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:43:06.503+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:43:06.529+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.121 seconds
+[2025-12-10T08:43:39.543+0300] {processor.py:161} INFO - Started process (PID=1580) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:43:39.544+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:43:39.546+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:43:39.546+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:43:39.570+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:43:39.601+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:43:39.600+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:43:39.626+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:43:39.625+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:43:39.650+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.115 seconds
+[2025-12-10T08:44:12.691+0300] {processor.py:161} INFO - Started process (PID=1585) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:44:12.692+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:44:12.695+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:44:12.694+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:44:12.720+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:44:12.753+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:44:12.752+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:44:12.778+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:44:12.777+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:44:12.801+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.117 seconds
+[2025-12-10T08:44:44.950+0300] {processor.py:161} INFO - Started process (PID=1590) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:44:44.951+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:44:44.953+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:44:44.953+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:44:44.984+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:44:45.019+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:44:45.019+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:44:45.048+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:44:45.048+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:44:45.073+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.133 seconds
+[2025-12-10T08:45:18.043+0300] {processor.py:161} INFO - Started process (PID=1595) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:45:18.045+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:45:18.047+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:45:18.047+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:45:18.074+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:45:18.108+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:45:18.108+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:45:18.152+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:45:18.151+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:45:18.194+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.159 seconds
+[2025-12-10T08:45:51.247+0300] {processor.py:161} INFO - Started process (PID=1600) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:45:51.248+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:45:51.250+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:45:51.250+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:45:51.277+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:45:51.316+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:45:51.316+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:45:51.347+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:45:51.346+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:45:51.373+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.132 seconds
+[2025-12-10T08:46:23.491+0300] {processor.py:161} INFO - Started process (PID=1605) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:46:23.492+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:46:23.494+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:46:23.494+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:46:23.516+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:46:23.547+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:46:23.547+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:46:23.574+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:46:23.574+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:46:23.597+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.112 seconds
+[2025-12-10T08:46:56.648+0300] {processor.py:161} INFO - Started process (PID=1610) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:46:56.649+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:46:56.651+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:46:56.650+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:46:56.673+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:46:56.705+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:46:56.705+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:46:56.729+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:46:56.729+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:46:56.755+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.115 seconds
+[2025-12-10T08:47:29.900+0300] {processor.py:161} INFO - Started process (PID=1615) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:47:29.901+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:47:29.906+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:47:29.905+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:47:29.937+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:47:29.978+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:47:29.977+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:47:30.009+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:47:30.009+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:47:30.034+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.144 seconds
+[2025-12-10T08:48:02.150+0300] {processor.py:161} INFO - Started process (PID=1620) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:48:02.151+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:48:02.153+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:48:02.152+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:48:02.174+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:48:02.207+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:48:02.207+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:48:02.232+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:48:02.232+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:48:02.256+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.114 seconds
+[2025-12-10T08:48:35.245+0300] {processor.py:161} INFO - Started process (PID=1625) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:48:35.246+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:48:35.248+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:48:35.248+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:48:35.269+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:48:35.301+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:48:35.301+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:48:35.324+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:48:35.324+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:48:35.347+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.110 seconds
+[2025-12-10T08:49:08.509+0300] {processor.py:161} INFO - Started process (PID=1630) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:49:08.511+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:49:08.514+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:49:08.513+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:49:08.547+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:49:08.582+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:49:08.582+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:49:08.606+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:49:08.606+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:49:08.633+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.132 seconds
+[2025-12-10T08:49:40.703+0300] {processor.py:161} INFO - Started process (PID=1635) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:49:40.704+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:49:40.706+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:49:40.706+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:49:40.724+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:49:40.756+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:49:40.755+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:49:40.782+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:49:40.781+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:49:40.803+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.107 seconds
+[2025-12-10T08:50:13.895+0300] {processor.py:161} INFO - Started process (PID=1640) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:50:13.896+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:50:13.898+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:50:13.898+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:50:13.920+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:50:13.959+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:50:13.959+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:50:13.985+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:50:13.985+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:50:14.011+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.123 seconds
+[2025-12-10T08:50:47.044+0300] {processor.py:161} INFO - Started process (PID=1645) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:50:47.046+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:50:47.049+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:50:47.048+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:50:47.077+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:50:47.113+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:50:47.113+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:50:47.136+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:50:47.136+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:50:47.159+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.124 seconds
+[2025-12-10T08:51:19.287+0300] {processor.py:161} INFO - Started process (PID=1650) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:51:19.288+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:51:19.290+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:51:19.290+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:51:19.312+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:51:19.343+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:51:19.342+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:51:19.383+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:51:19.383+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:51:19.404+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.124 seconds
+[2025-12-10T08:51:52.490+0300] {processor.py:161} INFO - Started process (PID=1655) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:51:52.491+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:51:52.494+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:51:52.493+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:51:52.515+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:51:52.548+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:51:52.547+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:51:52.574+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:51:52.574+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:51:52.596+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.114 seconds
+[2025-12-10T08:52:25.755+0300] {processor.py:161} INFO - Started process (PID=1660) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:52:25.756+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:52:25.758+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:52:25.757+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:52:25.777+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:52:25.807+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:52:25.807+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:52:25.829+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:52:25.829+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:52:25.853+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.104 seconds
+[2025-12-10T08:52:57.956+0300] {processor.py:161} INFO - Started process (PID=1665) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:52:57.958+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:52:57.961+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:52:57.960+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:52:57.986+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:52:58.026+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:52:58.025+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:52:58.054+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:52:58.054+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:52:58.077+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.128 seconds
+[2025-12-10T08:53:31.150+0300] {processor.py:161} INFO - Started process (PID=1670) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:53:31.152+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:53:31.155+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:53:31.154+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:53:31.193+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:53:31.240+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:53:31.240+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:53:31.269+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:53:31.269+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:53:31.293+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.153 seconds
+[2025-12-10T08:54:04.236+0300] {processor.py:161} INFO - Started process (PID=1675) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:54:04.238+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:54:04.240+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:54:04.240+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:54:04.265+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:54:04.300+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:54:04.299+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:54:04.324+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:54:04.324+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:54:04.354+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.127 seconds
+[2025-12-10T08:54:36.391+0300] {processor.py:161} INFO - Started process (PID=1680) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:54:36.392+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:54:36.394+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:54:36.394+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:54:36.417+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:54:36.455+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:54:36.454+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:54:36.481+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:54:36.481+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:54:36.505+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.121 seconds
+[2025-12-10T08:55:09.561+0300] {processor.py:161} INFO - Started process (PID=1685) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:55:09.563+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:55:09.569+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:55:09.567+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:55:09.616+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:55:09.672+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:55:09.671+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:55:09.705+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:55:09.705+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:55:09.735+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.189 seconds
+[2025-12-10T08:55:42.647+0300] {processor.py:161} INFO - Started process (PID=1690) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:55:42.649+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:55:42.654+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:55:42.653+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:55:42.697+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:55:42.758+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:55:42.757+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:55:42.801+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:55:42.800+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:55:42.835+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.199 seconds
+[2025-12-10T08:56:15.005+0300] {processor.py:161} INFO - Started process (PID=1695) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:56:15.007+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:56:15.009+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:56:15.008+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:56:15.030+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:56:15.061+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:56:15.060+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:56:15.089+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:56:15.089+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:56:15.112+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.114 seconds
+[2025-12-10T08:56:48.272+0300] {processor.py:161} INFO - Started process (PID=1700) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:56:48.273+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:56:48.276+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:56:48.275+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:56:48.304+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:56:48.338+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:56:48.337+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:56:48.364+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:56:48.364+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:56:48.387+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.121 seconds
+[2025-12-10T08:57:21.401+0300] {processor.py:161} INFO - Started process (PID=1705) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:57:21.402+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:57:21.405+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:57:21.405+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:57:21.424+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:57:21.457+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:57:21.457+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:57:21.483+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:57:21.483+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:57:21.504+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.110 seconds
+[2025-12-10T08:57:53.641+0300] {processor.py:161} INFO - Started process (PID=1710) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:57:53.643+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:57:53.646+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:57:53.645+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:57:53.670+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:57:53.704+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:57:53.704+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:57:53.736+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:57:53.736+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:57:53.774+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.142 seconds
+[2025-12-10T08:58:26.741+0300] {processor.py:161} INFO - Started process (PID=1715) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:58:26.742+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:58:26.744+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:58:26.744+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:58:26.767+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:58:26.801+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:58:26.800+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:58:26.825+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:58:26.825+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:58:26.850+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.117 seconds
+[2025-12-10T08:58:59.658+0300] {processor.py:161} INFO - Started process (PID=1720) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:58:59.661+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:58:59.666+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:58:59.665+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:58:59.727+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:58:59.983+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:58:59.983+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:59:00.076+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:59:00.076+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:59:00.103+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.459 seconds
+[2025-12-10T08:59:32.195+0300] {processor.py:161} INFO - Started process (PID=1725) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:59:32.197+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T08:59:32.199+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:59:32.199+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:59:32.264+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T08:59:32.333+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:59:32.332+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T08:59:32.386+0300] {logging_mixin.py:188} INFO - [2025-12-10T08:59:32.385+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T08:59:32.415+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.231 seconds
+[2025-12-10T09:00:03.105+0300] {processor.py:161} INFO - Started process (PID=1730) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:00:03.106+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:00:03.109+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:00:03.109+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:00:03.140+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:00:03.171+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:00:03.170+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:00:03.195+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:00:03.195+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:00:03.217+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.120 seconds
+[2025-12-10T09:00:36.687+0300] {processor.py:161} INFO - Started process (PID=1735) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:00:36.689+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:00:36.692+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:00:36.691+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:00:36.716+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:00:36.757+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:00:36.757+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:00:36.788+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:00:36.787+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:00:36.813+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.135 seconds
+[2025-12-10T09:01:07.250+0300] {processor.py:161} INFO - Started process (PID=1740) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:01:07.251+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:01:07.253+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:01:07.253+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:01:07.276+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:01:07.309+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:01:07.309+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:01:07.333+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:01:07.333+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:01:07.357+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.113 seconds
+[2025-12-10T09:01:38.441+0300] {processor.py:161} INFO - Started process (PID=1745) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:01:38.442+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:01:38.444+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:01:38.444+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:01:38.471+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:01:38.503+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:01:38.503+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:01:38.527+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:01:38.527+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:01:38.548+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.115 seconds
+[2025-12-10T09:02:11.635+0300] {processor.py:161} INFO - Started process (PID=1750) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:02:11.636+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:02:11.638+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:02:11.638+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:02:11.660+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:02:11.690+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:02:11.689+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:02:11.714+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:02:11.714+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:02:11.747+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.119 seconds
+[2025-12-10T09:02:44.099+0300] {processor.py:161} INFO - Started process (PID=1755) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:02:44.100+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:02:44.103+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:02:44.102+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:02:44.126+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:02:44.157+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:02:44.157+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:02:44.181+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:02:44.181+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:02:44.199+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.110 seconds
+[2025-12-10T09:03:17.205+0300] {processor.py:161} INFO - Started process (PID=1760) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:03:17.207+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:03:17.209+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:03:17.209+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:03:17.231+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:03:17.263+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:03:17.262+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:03:17.287+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:03:17.287+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:03:17.315+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.117 seconds
+[2025-12-10T09:03:50.401+0300] {processor.py:161} INFO - Started process (PID=1765) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:03:50.402+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:03:50.404+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:03:50.404+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:03:50.431+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:03:50.477+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:03:50.476+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:03:50.506+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:03:50.506+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:03:50.529+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.137 seconds
+[2025-12-10T09:04:22.460+0300] {processor.py:161} INFO - Started process (PID=1770) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:04:22.461+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:04:22.464+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:04:22.463+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:04:22.497+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:04:22.546+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:04:22.545+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:04:22.586+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:04:22.585+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:04:22.616+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.166 seconds
+[2025-12-10T09:04:55.547+0300] {processor.py:161} INFO - Started process (PID=1775) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:04:55.548+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:04:55.550+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:04:55.549+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:04:55.568+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:04:55.597+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:04:55.597+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:04:55.624+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:04:55.624+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:04:55.648+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.108 seconds
+[2025-12-10T09:05:28.757+0300] {processor.py:161} INFO - Started process (PID=1780) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:05:28.759+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:05:28.761+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:05:28.761+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:05:28.792+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:05:28.841+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:05:28.841+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:05:28.883+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:05:28.883+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:05:28.920+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.172 seconds
+[2025-12-10T09:06:01.094+0300] {processor.py:161} INFO - Started process (PID=1785) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:06:01.095+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:06:01.097+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:06:01.097+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:06:01.118+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:06:01.150+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:06:01.150+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:06:01.176+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:06:01.176+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:06:01.201+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.114 seconds
+[2025-12-10T09:06:34.143+0300] {processor.py:161} INFO - Started process (PID=1790) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:06:34.145+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:06:34.147+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:06:34.147+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:06:34.173+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:06:34.211+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:06:34.210+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:06:34.245+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:06:34.245+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:06:34.270+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.136 seconds
+[2025-12-10T09:07:07.313+0300] {processor.py:161} INFO - Started process (PID=1795) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:07:07.315+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:07:07.318+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:07:07.317+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:07:07.342+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:07:07.386+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:07:07.386+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:07:07.415+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:07:07.415+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:07:07.440+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.135 seconds
+[2025-12-10T09:07:40.312+0300] {processor.py:161} INFO - Started process (PID=1800) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:07:40.313+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:07:40.316+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:07:40.315+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:07:40.343+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:07:40.380+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:07:40.380+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:07:40.412+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:07:40.412+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:07:40.438+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.135 seconds
+[2025-12-10T09:08:12.540+0300] {processor.py:161} INFO - Started process (PID=1805) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:08:12.541+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:08:12.544+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:08:12.543+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:08:12.586+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:08:12.637+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:08:12.636+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:08:12.675+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:08:12.674+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:08:12.709+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.178 seconds
+[2025-12-10T09:08:45.720+0300] {processor.py:161} INFO - Started process (PID=1810) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:08:45.721+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:08:45.723+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:08:45.723+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:08:45.743+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:08:45.782+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:08:45.781+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:08:45.817+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:08:45.817+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:08:45.840+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.129 seconds
+[2025-12-10T09:09:18.867+0300] {processor.py:161} INFO - Started process (PID=1815) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:09:18.868+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:09:18.870+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:09:18.870+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:09:18.890+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:09:18.922+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:09:18.921+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:09:18.948+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:09:18.947+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:09:18.973+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.113 seconds
+[2025-12-10T09:09:51.013+0300] {processor.py:161} INFO - Started process (PID=1820) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:09:51.016+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:09:51.021+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:09:51.020+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:09:51.071+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:09:51.139+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:09:51.139+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:09:51.193+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:09:51.193+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:09:51.232+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.234 seconds
+[2025-12-10T09:10:24.095+0300] {processor.py:161} INFO - Started process (PID=1825) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:10:24.097+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:10:24.101+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:10:24.100+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:10:24.134+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:10:24.175+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:10:24.175+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:10:24.205+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:10:24.205+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:10:24.231+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.147 seconds
+[2025-12-10T09:10:57.257+0300] {processor.py:161} INFO - Started process (PID=1830) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:10:57.259+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:10:57.262+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:10:57.262+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:10:57.297+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:10:57.348+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:10:57.348+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:10:57.386+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:10:57.385+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:10:57.413+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.167 seconds
+[2025-12-10T09:11:29.481+0300] {processor.py:161} INFO - Started process (PID=1835) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:11:29.482+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:11:29.486+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:11:29.485+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:11:29.522+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:11:29.567+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:11:29.567+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:11:29.598+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:11:29.598+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:11:29.624+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.153 seconds
+[2025-12-10T09:12:02.532+0300] {processor.py:161} INFO - Started process (PID=1840) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:12:02.534+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:12:02.537+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:12:02.536+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:12:02.566+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:12:02.615+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:12:02.615+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:12:02.657+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:12:02.657+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:12:02.688+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.165 seconds
+[2025-12-10T09:12:35.750+0300] {processor.py:161} INFO - Started process (PID=1845) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:12:35.751+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:12:35.754+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:12:35.753+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:12:35.786+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:12:35.838+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:12:35.837+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:12:35.876+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:12:35.875+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:12:35.901+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.160 seconds
+[2025-12-10T09:13:08.823+0300] {processor.py:161} INFO - Started process (PID=1850) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:13:08.824+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:13:08.826+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:13:08.826+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:13:08.855+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:13:08.894+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:13:08.893+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:13:08.924+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:13:08.924+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:13:08.959+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.146 seconds
+[2025-12-10T09:13:41.276+0300] {processor.py:161} INFO - Started process (PID=1855) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:13:41.277+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:13:41.280+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:13:41.280+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:13:41.315+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:13:41.369+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:13:41.368+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:13:41.401+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:13:41.401+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:13:41.424+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.158 seconds
+[2025-12-10T09:14:14.377+0300] {processor.py:161} INFO - Started process (PID=1860) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:14:14.379+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:14:14.383+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:14:14.382+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:14:14.420+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:14:14.480+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:14:14.479+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:14:14.528+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:14:14.528+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:14:14.565+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.200 seconds
+[2025-12-10T09:14:46.748+0300] {processor.py:161} INFO - Started process (PID=1865) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:14:46.751+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:14:46.756+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:14:46.755+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:14:46.797+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:14:46.850+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:14:46.849+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:14:46.893+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:14:46.892+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:14:46.924+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.195 seconds
+[2025-12-10T09:15:19.890+0300] {processor.py:161} INFO - Started process (PID=1870) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:15:19.892+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:15:19.894+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:15:19.894+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:15:19.922+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:15:19.958+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:15:19.958+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:15:20.009+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:15:20.009+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:15:20.047+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.165 seconds
+[2025-12-10T09:15:53.093+0300] {processor.py:161} INFO - Started process (PID=1875) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:15:53.095+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:15:53.097+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:15:53.097+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:15:53.128+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:15:53.177+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:15:53.177+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:15:53.209+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:15:53.209+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:15:53.232+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.151 seconds
+[2025-12-10T09:16:25.323+0300] {processor.py:161} INFO - Started process (PID=1880) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:16:25.324+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:16:25.326+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:16:25.326+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:16:25.352+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:16:25.386+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:16:25.386+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:16:25.420+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:16:25.420+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:16:25.448+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.132 seconds
+[2025-12-10T09:16:58.453+0300] {processor.py:161} INFO - Started process (PID=1885) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:16:58.454+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:16:58.455+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:16:58.455+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:16:58.478+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:16:58.510+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:16:58.510+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:16:58.537+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:16:58.537+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:16:58.607+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.162 seconds
+[2025-12-10T09:17:31.701+0300] {processor.py:161} INFO - Started process (PID=1890) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:17:31.702+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:17:31.704+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:17:31.703+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:17:31.725+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:17:31.754+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:17:31.754+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:17:31.779+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:17:31.779+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:17:31.805+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.111 seconds
+[2025-12-10T09:18:03.967+0300] {processor.py:161} INFO - Started process (PID=1895) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:18:03.968+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:18:03.971+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:18:03.970+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:18:03.999+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:18:04.038+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:18:04.037+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:18:04.069+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:18:04.068+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:18:04.092+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.132 seconds
+[2025-12-10T09:18:37.067+0300] {processor.py:161} INFO - Started process (PID=1900) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:18:37.069+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:18:37.071+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:18:37.071+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:18:37.101+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:18:37.146+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:18:37.145+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:18:37.174+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:18:37.173+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:18:37.197+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.138 seconds
+[2025-12-10T09:19:10.255+0300] {processor.py:161} INFO - Started process (PID=1905) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:19:10.256+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:19:10.258+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:19:10.258+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:19:10.285+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:19:10.318+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:19:10.318+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:19:10.345+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:19:10.345+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:19:10.372+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.124 seconds
+[2025-12-10T09:19:42.425+0300] {processor.py:161} INFO - Started process (PID=1910) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:19:42.427+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:19:42.429+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:19:42.429+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:19:42.457+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:19:42.494+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:19:42.494+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:19:42.526+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:19:42.526+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:19:42.554+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.137 seconds
+[2025-12-10T09:20:15.536+0300] {processor.py:161} INFO - Started process (PID=1915) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:20:15.538+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:20:15.540+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:20:15.540+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:20:15.568+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:20:15.654+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:20:15.654+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:20:15.734+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:20:15.733+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:20:15.785+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.257 seconds
+[2025-12-10T09:20:48.827+0300] {processor.py:161} INFO - Started process (PID=1920) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:20:48.829+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:20:48.832+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:20:48.831+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:20:48.903+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:20:48.984+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:20:48.984+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:20:49.025+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:20:49.025+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:20:49.054+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.244 seconds
+[2025-12-10T09:21:19.746+0300] {processor.py:161} INFO - Started process (PID=1925) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:21:19.748+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:21:19.751+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:21:19.751+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:21:19.786+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:21:19.841+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:21:19.841+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:21:19.878+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:21:19.878+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:21:19.918+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.187 seconds
+[2025-12-10T09:21:50.814+0300] {processor.py:161} INFO - Started process (PID=1930) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:21:50.816+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:21:50.818+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:21:50.818+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:21:50.850+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:21:50.909+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:21:50.909+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:21:50.947+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:21:50.947+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:21:50.978+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.172 seconds
+[2025-12-10T09:22:21.425+0300] {processor.py:161} INFO - Started process (PID=1935) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:22:21.426+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:22:21.429+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:22:21.429+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:22:21.462+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:22:21.510+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:22:21.509+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:22:21.544+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:22:21.544+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:22:21.576+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.162 seconds
+[2025-12-10T09:22:52.632+0300] {processor.py:161} INFO - Started process (PID=1940) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:22:52.633+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:22:52.636+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:22:52.635+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:22:52.662+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:22:52.715+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:22:52.715+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:22:52.755+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:22:52.755+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:22:52.780+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.154 seconds
+[2025-12-10T09:23:23.682+0300] {processor.py:161} INFO - Started process (PID=1945) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:23:23.685+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:23:23.690+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:23:23.689+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:23:23.781+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:23:23.897+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:23:23.897+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:23:23.972+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:23:23.971+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:23:24.013+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.344 seconds
+[2025-12-10T09:23:54.093+0300] {processor.py:161} INFO - Started process (PID=1950) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:23:54.095+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:23:54.099+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:23:54.098+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:23:54.139+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:23:54.190+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:23:54.190+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:23:54.240+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:23:54.239+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:23:54.276+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.196 seconds
+[2025-12-10T09:24:25.111+0300] {processor.py:161} INFO - Started process (PID=1955) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:24:25.112+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:24:25.115+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:24:25.114+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:24:25.139+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:24:25.174+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:24:25.174+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:24:25.203+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:24:25.203+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:24:25.227+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.126 seconds
+[2025-12-10T09:24:56.143+0300] {processor.py:161} INFO - Started process (PID=1960) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:24:56.144+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:24:56.146+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:24:56.146+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:24:56.171+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:24:56.209+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:24:56.209+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:24:56.239+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:24:56.239+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:24:56.267+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.132 seconds
+[2025-12-10T09:25:26.327+0300] {processor.py:161} INFO - Started process (PID=1965) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:25:26.329+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:25:26.332+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:25:26.331+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:25:26.362+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:25:26.406+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:25:26.406+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:25:26.439+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:25:26.439+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:25:26.477+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.159 seconds
+[2025-12-10T09:25:56.551+0300] {processor.py:161} INFO - Started process (PID=1970) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:25:56.552+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:25:56.555+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:25:56.554+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:25:56.584+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:25:56.629+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:25:56.629+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:25:56.666+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:25:56.666+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:25:56.693+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.152 seconds
+[2025-12-10T09:26:26.843+0300] {processor.py:161} INFO - Started process (PID=1975) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:26:26.847+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:26:26.852+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:26:26.851+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:26:26.927+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:26:27.018+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:26:27.017+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:26:27.070+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:26:27.070+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:26:27.119+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.297 seconds
+[2025-12-10T09:26:57.204+0300] {processor.py:161} INFO - Started process (PID=1980) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:26:57.206+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:26:57.209+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:26:57.208+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:26:57.246+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:26:57.289+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:26:57.289+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:26:57.324+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:26:57.324+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:26:57.353+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.160 seconds
+[2025-12-10T09:27:28.218+0300] {processor.py:161} INFO - Started process (PID=1985) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:27:28.219+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:27:28.221+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:27:28.221+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:27:28.241+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:27:28.279+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:27:28.278+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:27:28.306+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:27:28.306+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:27:28.330+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.119 seconds
+[2025-12-10T09:27:59.272+0300] {processor.py:161} INFO - Started process (PID=1990) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:27:59.274+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:27:59.276+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:27:59.276+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:27:59.304+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:27:59.337+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:27:59.337+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:27:59.365+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:27:59.365+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:27:59.390+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.126 seconds
+[2025-12-10T09:28:30.470+0300] {processor.py:161} INFO - Started process (PID=1995) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:28:30.473+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:28:30.477+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:28:30.476+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:28:30.540+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:28:30.629+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:28:30.628+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:28:30.716+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:28:30.716+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:28:30.790+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.335 seconds
+[2025-12-10T09:29:01.507+0300] {processor.py:161} INFO - Started process (PID=2000) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:29:01.509+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:29:01.512+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:29:01.511+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:29:01.541+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:29:01.586+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:29:01.585+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:29:01.621+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:29:01.621+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:29:01.651+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.155 seconds
+[2025-12-10T09:29:34.550+0300] {processor.py:161} INFO - Started process (PID=2005) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:29:34.552+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:29:34.555+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:29:34.554+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:29:34.582+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:29:34.624+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:29:34.624+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:29:34.658+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:29:34.657+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:29:34.686+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.143 seconds
+[2025-12-10T09:30:06.812+0300] {processor.py:161} INFO - Started process (PID=2010) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:30:06.813+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:30:06.816+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:30:06.815+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:30:06.849+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:30:06.891+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:30:06.891+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:30:06.918+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:30:06.918+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:30:06.943+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.136 seconds
+[2025-12-10T09:30:40.023+0300] {processor.py:161} INFO - Started process (PID=2015) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:30:40.027+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:30:40.031+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:30:40.030+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:30:40.066+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:30:40.114+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:30:40.113+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:30:40.160+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:30:40.160+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:30:40.204+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.190 seconds
+[2025-12-10T09:31:13.071+0300] {processor.py:161} INFO - Started process (PID=2020) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:31:13.072+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:31:13.074+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:31:13.074+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:31:13.098+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:31:13.144+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:31:13.144+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:31:13.171+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:31:13.170+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:31:13.197+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.133 seconds
+[2025-12-10T09:31:46.112+0300] {processor.py:161} INFO - Started process (PID=2025) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:31:46.113+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:31:46.116+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:31:46.116+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:31:46.150+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:31:46.194+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:31:46.193+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:31:46.262+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:31:46.262+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:31:46.352+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.250 seconds
+[2025-12-10T09:32:18.374+0300] {processor.py:161} INFO - Started process (PID=2030) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:32:18.375+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:32:18.377+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:32:18.377+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:32:18.399+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:32:18.432+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:32:18.432+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:32:18.455+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:32:18.455+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:32:18.476+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.108 seconds
+[2025-12-10T09:32:51.554+0300] {processor.py:161} INFO - Started process (PID=2035) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:32:51.555+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:32:51.558+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:32:51.557+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:32:51.595+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:32:51.644+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:32:51.643+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:32:51.670+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:32:51.670+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:32:51.689+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.142 seconds
+[2025-12-10T09:33:24.700+0300] {processor.py:161} INFO - Started process (PID=2040) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:33:24.702+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:33:24.705+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:33:24.705+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:33:24.739+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:33:24.785+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:33:24.784+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:33:24.822+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:33:24.822+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:33:24.855+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.167 seconds
+[2025-12-10T09:33:56.907+0300] {processor.py:161} INFO - Started process (PID=2045) to work on /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:33:56.916+0300] {processor.py:830} INFO - Processing file /opt/airflow/dags/pg_to_pg_spark.py for tasks to queue
+[2025-12-10T09:33:56.919+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:33:56.918+0300] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:33:56.946+0300] {processor.py:840} INFO - DAG(s) 'pg_to_pg_spark' retrieved from /opt/airflow/dags/pg_to_pg_spark.py
+[2025-12-10T09:33:56.979+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:33:56.978+0300] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-10T09:33:57.003+0300] {logging_mixin.py:188} INFO - [2025-12-10T09:33:57.003+0300] {dag.py:3954} INFO - Setting next_dagrun for pg_to_pg_spark to 2025-12-09 21:00:00+00:00, run_after=2025-12-10 21:00:00+00:00
+[2025-12-10T09:33:57.024+0300] {processor.py:183} INFO - Processing /opt/airflow/dags/pg_to_pg_spark.py took 0.139 seconds
